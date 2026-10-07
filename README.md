@@ -1,6 +1,3 @@
-# surgical-sentinel
-AI-assisted surgical item tracking and count reconciliation using real-time computer vision.
-
 # Surgical Sentinel
 
 AI-assisted surgical item tracking and count reconciliation system.
